@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Peony</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Sweet Peony</h1>
+  <p class="subjudul">Aplikasi Kasir Toko Bunga</p>
+
+  <div class="card">
+
+    <label>Nama Pembeli</label>
+    <input type="text" id="namaPembeli">
+
+    <label>Nama Bunga</label>
+    <select id="namaBarang" onchange="updateHarga()">
+
+      <option value="">-- Pilih Bunga --</option>
+
+      <option value="35000">Windflower</option>
+      <option value="15000">Camellia</option>
+      <option value="15000">Garbera</option>
+      <option value="15000">Daffodils</option>
+      <option value="20000">Hydrangea</option>
+      <option value="40000">Tulip</option>
+      <option value="30000">Magnolia</option>
+      <option value="15000">Matahari</option>
+      <option value="20000">Alamanda</option>
+      <option value="15000">Melati</option>
+      <option value="30000">Mawar</option>
+
+    </select>
+
+    <label>Harga Barang</label>
+    <input type="text" id="hargaBarang" readonly>
+
+    <label>Jumlah Beli</label>
+    <input type="number" id="jumlahBeli">
+
+    <button onclick="tambahKeranjang()">
+      Tambah ke Keranjang
+    </button>
+
+  </div>
+
+  <!-- KERANJANG -->
+  <div class="keranjang">
+
+    <h2>🛒 Keranjang Belanja</h2>
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Bunga</th>
+          <th>Harga</th>
+          <th>Jumlah</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+
+      <tbody id="isiKeranjang"></tbody>
+
+    </table>
+
+    <h3 id="grandTotal">
+      Total : Rp 0
+    </h3>
+
+    <label>Uang Bayar</label>
+    <input
+      type="number"
+      id="uangBayar"
+      oninput="hitungKembalian()"
+    >
+
+    <label>Kembalian</label>
+    <input type="text" id="kembalian" readonly>
+
+    <button onclick="buatStruk()">
+      Buat Struk
+    </button>
+
+  </div>
+
+  <!-- STRUK -->
+  <div class="struk" id="struk">
+
+    <h2>Sweet Peony</h2>
+
+    <p id="tanggal"></p>
+    <p id="namaStruk"></p>
+
+    <hr>
+
+    <div id="detailStruk"></div>
+
+    <hr>
+
+    <p id="totalStruk"></p>
+    <p id="bayarStruk"></p>
+    <p id="kembaliStruk"></p>
+
+    <button onclick="window.print()">
+      🖨 Cetak Struk
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:linear-gradient(to right,#ffd6e7,#dff5ff);
+  padding:20px;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+}
+
+h1{
+  text-align:center;
+  color:#ff5fa2;
+}
+
+.subjudul{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.card,
+.keranjang,
+.struk{
+  background:white;
+  padding:25px;
+  border-radius:20px;
+  margin-top:20px;
+  box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+label{
+  display:block;
+  margin-top:15px;
+  margin-bottom:5px;
+}
+
+input,
+select{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:2px solid #cdefff;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  background:#ff8fbd;
+  color:white;
+  border-radius:10px;
+  margin-top:20px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#ff5fa2;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:15px;
+}
+
+th,td{
+  border:1px solid #ddd;
+  padding:10px;
+  text-align:center;
+}
+
+th{
+  background:#ffd6e7;
+}
+
+#grandTotal{
+  margin-top:20px;
+  color:#ff5fa2;
+}
+
+.struk{
+  display:none;
+}
+
+@media print{
+
+  body *{
+    visibility:hidden;
+  }
+
+  #struk,
+  #struk *{
+    visibility:visible;
+  }
+
+  #struk{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+  }
+
+  button{
+    display:none;
+  }
+
+#detailStruk p{
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  padding-bottom: 5px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.struk{
+  line-height: 1.8;
+}
+
+.struk h2{
+  text-align: center;
+  margin-bottom: 10px;
+  color: #ff5fa2;
+}
+
+#totalStruk,
+#bayarStruk,
+#kembaliStruk{
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+}
